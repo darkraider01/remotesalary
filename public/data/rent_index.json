@@ -1,77 +1,77 @@
 {
   "US": {
-    "capital": 350,
-    "tier1": 250,
-    "tier2": 160
+    "capital": 400,
+    "tier1": 280,
+    "tier2": 180
   },
   "IN": {
-    "capital": 105,
-    "tier1": 85,
-    "tier2": 50
+    "capital": 180,
+    "tier1": 115,
+    "tier2": 75
   },
   "SG": {
-    "capital": 311,
-    "tier1": 244,
-    "tier2": 156
+    "capital": 296.3,
+    "tier1": 222.2,
+    "tier2": 163
   },
   "CH": {
-    "capital": 285,
-    "tier1": 270,
-    "tier2": 225
+    "capital": 278,
+    "tier1": 222,
+    "tier2": 167
   },
   "NL": {
-    "capital": 190,
-    "tier1": 150,
+    "capital": 240,
+    "tier1": 163,
     "tier2": 120
   },
   "GB": {
-    "capital": 252,
-    "tier1": 145,
-    "tier2": 113
+    "capital": 278,
+    "tier1": 152,
+    "tier2": 114
   },
   "CA": {
-    "capital": 193,
-    "tier1": 141,
-    "tier2": 111
+    "capital": 185,
+    "tier1": 165,
+    "tier2": 110
   },
   "AE": {
     "capital": 270,
-    "tier1": 260,
-    "tier2": 130
+    "tier1": 220,
+    "tier2": 110
   },
   "NO": {
     "capital": 170,
-    "tier1": 135,
-    "tier2": 95
+    "tier1": 130,
+    "tier2": 105
   },
   "IE": {
-    "capital": 216,
-    "tier1": 151,
-    "tier2": 119
+    "capital": 210,
+    "tier1": 165,
+    "tier2": 125
   },
   "LU": {
     "capital": 220,
-    "tier1": 165,
-    "tier2": 130
-  },
-  "AU": {
-    "capital": 200,
     "tier1": 150,
     "tier2": 120
   },
+  "AU": {
+    "capital": 210,
+    "tier1": 158,
+    "tier2": 132
+  },
   "QA": {
-    "capital": 188.3,
-    "tier1": 115.5,
-    "tier2": 95
+    "capital": 200,
+    "tier1": 175,
+    "tier2": 140
   },
   "BN": {
-    "capital": 80,
-    "tier1": 70,
-    "tier2": 50
+    "capital": 62.9,
+    "tier1": 40.7,
+    "tier2": 29.6
   },
   "MO": {
     "capital": 250,
-    "tier1": 185,
-    "tier2": 150
+    "tier1": 200,
+    "tier2": 180
   }
 }

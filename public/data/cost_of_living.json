@@ -1,62 +1,62 @@
 {
   "US": {
     "index": 150,
-    "description": "Covers groceries, utilities, transportation, and miscellaneous expenses, varying across different US regions."
+    "description": "Covers groceries, utilities, transportation, dining, and miscellaneous personal expenses for an average lifestyle in major to medium-sized US cities."
   },
   "IN": {
-    "index": 55,
-    "description": "Reflects significantly lower costs for groceries, transportation, utilities, and daily essentials compared to Western countries, offering a comfortable lifestyle on a lower budget."
+    "index": 69,
+    "description": "Cost of living for a comfortable lifestyle excluding rent, covering groceries, utilities, local transport, and leisure, which is generally lower than Western countries."
   },
   "SG": {
-    "index": 175.9,
-    "description": "The cost of living in Singapore, excluding rent, is high. Groceries, dining out (especially at Western restaurants), and private transportation are expensive. Public transport and local hawker food offer more affordable options."
+    "index": 160,
+    "description": "High overall cost of living, particularly for groceries, dining, and leisure. Public transport is efficient and relatively affordable, but car ownership is extremely expensive."
   },
   "CH": {
-    "index": 250,
-    "description": "Extremely high cost of living covering food, utilities, transport, mandatory health insurance, and leisure. Groceries and services are particularly expensive."
+    "index": 235,
+    "description": "High cost of living covering groceries, transport, utilities, health insurance, and leisure, among the highest globally."
   },
   "NL": {
-    "index": 136,
-    "description": "Moderate cost for groceries and public transportation; utilities are reasonable but eating out is relatively expensive."
+    "index": 125,
+    "description": "High costs for groceries, dining, and utilities; efficient public transport is available."
   },
   "GB": {
-    "index": 150,
-    "description": "High cost for groceries, utilities, and transport, particularly elevated in London and other major cities. Healthcare is publicly funded."
+    "index": 127,
+    "description": "Cost of living excluding rent, covering groceries, transportation, utilities, and leisure. London is significantly more expensive than other regions."
   },
   "CA": {
-    "index": 116,
-    "description": "Covers average costs for groceries, transportation, utilities, and other essential living expenses excluding rent."
+    "index": 120,
+    "description": "Cost of living for groceries, transportation, and utilities is generally high, especially in major urban areas."
   },
   "AE": {
     "index": 145,
-    "description": "High cost of living for groceries, transportation, and dining, especially in major cities like Dubai and Abu Dhabi."
+    "description": "High cost of living, especially for imported goods and dining. Utilities and groceries can be significant, but public transportation is relatively affordable."
   },
   "NO": {
-    "index": 170,
-    "description": "Norway has a high cost of living, particularly for groceries, dining out, and transportation, significantly higher than many other developed countries."
+    "index": 106,
+    "description": "High costs for groceries, transportation, utilities, and dining out."
   },
   "IE": {
-    "index": 119,
-    "description": "Covers groceries, transportation, utilities, and leisure activities, reflecting relatively high costs, particularly in major urban centers."
+    "index": 129.1,
+    "description": "High for groceries, transport, and utilities; moderate for dining out and leisure. Generally one of the more expensive EU countries, particularly in Dublin."
   },
   "LU": {
-    "index": 138,
-    "description": "High cost of living, particularly for groceries, dining out, and personal services."
+    "index": 177,
+    "description": "High cost of living, especially for groceries and dining; however, public transportation is free."
   },
   "AU": {
-    "index": 132,
-    "description": "High cost of living driven by groceries, dining, and utilities. Public transport is efficient in major cities."
+    "index": 108,
+    "description": "Australia's cost of living, excluding rent, is high, particularly for groceries, dining out, and utilities."
   },
   "QA": {
-    "index": 150,
-    "description": "High cost of living, particularly for food, imported goods, and entertainment, though some utilities may be subsidized."
+    "index": 125,
+    "description": "Cost of living is moderate to high, with utilities being relatively affordable but groceries, transportation, and dining out contributing to higher expenses."
   },
   "BN": {
-    "index": 105,
-    "description": "Moderate cost of living driven by affordable local food and subsidized fuel, though imported goods and services can be more expensive. Car ownership is essential for daily life."
+    "index": 62.3,
+    "description": "Overall cost of living is moderate, particularly for food and local services, significantly lower than many Western countries."
   },
   "MO": {
-    "index": 140,
-    "description": "High cost of living, particularly for imported goods, groceries, and dining out. Utilities and local transportation are moderately priced."
+    "index": 145,
+    "description": "High cost for groceries, dining out, utilities, and transportation, but generally slightly lower than major global financial hubs."
   }
 }

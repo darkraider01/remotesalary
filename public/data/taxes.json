@@ -1,62 +1,62 @@
 {
   "US": {
-    "effectiveRate": 0.29,
-    "description": "Includes federal and state income taxes, along with Social Security and Medicare contributions, for an average US earner."
+    "effectiveRate": 0.265,
+    "description": "Includes federal income tax, FICA (Social Security & Medicare), and an estimated average for state and local income taxes for an $85k earner."
   },
   "IN": {
-    "effectiveRate": 0.268,
-    "description": "Includes federal income tax and a 4% health and education cess, calculated under the New Tax Regime."
+    "effectiveRate": 0.313,
+    "description": "Includes central government income tax, applicable surcharge, and health & education cess for an $85k USD earner."
   },
   "SG": {
-    "effectiveRate": 0.064,
-    "description": "Singapore has a progressive income tax system with no capital gains tax. The effective rate for an $85k USD earner (approx. S$114.75k) primarily includes personal income tax, as there are no direct social security taxes on this income for most expatriates."
+    "effectiveRate": 0.0637,
+    "description": "Progressive income tax, no capital gains or inheritance tax."
   },
   "CH": {
-    "effectiveRate": 0.23,
-    "description": "Includes federal, cantonal, and municipal income taxes, plus mandatory social security contributions for AHV/IV/EO/ALV, and typically a pension fund contribution."
+    "effectiveRate": 0.21,
+    "description": "Includes federal, cantonal, and municipal income taxes, along with mandatory social security contributions (AHV/IV/EO, ALV) and occupational pension scheme (BVG) deductions."
   },
   "NL": {
-    "effectiveRate": 0.37,
-    "description": "Includes progressive income tax, social security contributions (AOW, WIA, Zvw), and other general taxes."
+    "effectiveRate": 0.32,
+    "description": "Includes progressive income tax (Box 1) and national insurance contributions, with general tax credits applied."
   },
   "GB": {
     "effectiveRate": 0.285,
-    "description": "Includes income tax (basic and higher rates) and National Insurance contributions."
+    "description": "Effective rate includes income tax (basic and higher rates) and employee National Insurance contributions for an annual income of approximately £67,150."
   },
   "CA": {
-    "effectiveRate": 0.26,
-    "description": "Includes federal and provincial income taxes, along with mandatory contributions like CPP and EI."
+    "effectiveRate": 0.302,
+    "description": "Includes federal and provincial (Ontario) income tax, plus Canada Pension Plan (CPP) and Employment Insurance (EI) contributions for an $85k USD equivalent earner."
   },
   "AE": {
     "effectiveRate": 0,
-    "description": "No personal income tax for residents of the UAE."
+    "description": "No personal income tax is levied on individuals in the UAE."
   },
   "NO": {
-    "effectiveRate": 0.32,
-    "description": "Includes national income tax, municipal tax, and social security contributions, with progressive rates for higher earners."
+    "effectiveRate": 0.31,
+    "description": "Includes national income tax (trinnskatt), municipal tax, and social security contributions."
   },
   "IE": {
-    "effectiveRate": 0.32,
-    "description": "Includes income tax, Universal Social Charge (USC), and Pay Related Social Insurance (PRSI) for a single earner."
+    "effectiveRate": 0.3236,
+    "description": "Includes progressive income tax, Universal Social Charge (USC), and Pay Related Social Insurance (PRSI) based on an €78,200 annual income for a single earner."
   },
   "LU": {
-    "effectiveRate": 0.225,
-    "description": "Includes progressive income tax and mandatory social security contributions for an $85k USD earner in Luxembourg."
+    "effectiveRate": 0.28,
+    "description": "Includes progressive income tax and mandatory social security contributions."
   },
   "AU": {
-    "effectiveRate": 0.274,
-    "description": "Includes federal income tax and Medicare levy."
+    "effectiveRate": 0.27,
+    "description": "Includes federal income tax and Medicare levy for an $85k USD equivalent earner in AUD."
   },
   "QA": {
     "effectiveRate": 0,
-    "description": "No personal income tax for residents."
+    "description": "No personal income tax on salaries and wages."
   },
   "BN": {
     "effectiveRate": 0,
-    "description": "Brunei Darussalam has no personal income tax."
+    "description": "Brunei has no personal income tax on employment income for residents."
   },
   "MO": {
-    "effectiveRate": 0.07,
-    "description": "Progressive personal income tax system with substantial exemptions and rebates, leading to a low effective tax rate for most earners."
+    "effectiveRate": 0.06,
+    "description": "Primarily Professional Tax with a significant 30% tax reduction for high earners, leading to a low effective rate. No VAT or capital gains tax."
   }
 }

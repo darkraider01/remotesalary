@@ -1,62 +1,62 @@
 {
   "US": {
     "effectiveRate": 0.22,
-    "description": "Effective federal income tax plus state and FICA estimates for an $85k earner"
+    "description": "Combined federal income tax, state income tax, and FICA for an $85k USD earner in New York."
   },
   "IN": {
     "effectiveRate": 0.3,
-    "description": "Income tax slab for earnings above 1.5 million INR, plus applicable surcharge and cess."
+    "description": "Income tax slab for earnings above 1.5 million INR, including surcharge and cess."
   },
   "SG": {
     "effectiveRate": 0.115,
-    "description": "Progressive resident income tax rate for $85k USD equivalent in SGD"
+    "description": "Progressive resident income tax rate in Singapore for an income equivalent to $85k USD (~$114k SGD)"
   },
   "CH": {
     "effectiveRate": 0.22,
-    "description": "Combined federal, cantonal, and municipal income tax in Zurich for an 85k USD earner"
+    "description": "Combined federal, cantonal, and municipal income tax for Zurich at $85k USD equivalent."
   },
   "NL": {
-    "effectiveRate": 0.37,
-    "description": "Effective tax rate including income tax brackets and social security contributions in Box 1 for an €80k equivalent earner."
+    "effectiveRate": 0.3693,
+    "description": "Box 1 progressive income tax rate including national insurance contributions for an income equivalent to 85k USD"
   },
   "GB": {
     "effectiveRate": 0.28,
-    "description": "Effective income tax and National Insurance rate for an $85k USD earner in the UK"
+    "description": "Income tax and National Insurance contributions combined for an 85k USD earner in the UK"
   },
   "CA": {
-    "effectiveRate": 0.31,
-    "description": "Combined federal and Ontario provincial income tax plus Canada Pension Plan and Employment Insurance contributions"
+    "effectiveRate": 0.28,
+    "description": "Combined federal and provincial income tax for Ontario at $85k USD equivalent"
   },
   "AE": {
     "effectiveRate": 0,
-    "description": "No personal income tax for individuals earning in the UAE"
+    "description": "Zero personal income tax on salaries and employment income"
   },
   "NO": {
-    "effectiveRate": 0.32,
-    "description": "Progressive income tax including national tax, municipal tax, and social security contributions"
+    "effectiveRate": 0.35,
+    "description": "Progressive income tax including national tax, municipal tax, and social security contributions (trygdeavgift)"
   },
   "IE": {
     "effectiveRate": 0.28,
-    "description": "Effective income tax and Universal Social Charge (USC) plus PRSI for an 85k USD earner in Ireland"
+    "description": "Effective income tax and Universal Social Charge (USC) for an 85k USD earner in Ireland."
   },
   "LU": {
     "effectiveRate": 0.28,
-    "description": "Progressive income tax, solidarity surcharge, and municipal business tax"
+    "description": "Progressive income tax including solidarity surcharge and social security contributions"
   },
   "AU": {
-    "effectiveRate": 0.23,
-    "description": "Income tax and Medicare levy for an approximate $85k USD (approx $130k AUD) earner"
+    "effectiveRate": 0.28,
+    "description": "Effective income tax rate including Medicare levy for an income equivalent to 85k USD (approx. 130k AUD)"
   },
   "QA": {
     "effectiveRate": 0,
-    "description": "Qatar does not levy personal income tax on salaries and wages."
+    "description": "Qatar does not levy personal income tax on individuals earning standard salaries."
   },
   "BN": {
     "effectiveRate": 0,
-    "description": "Brunei has no personal income tax."
+    "description": "Brunei has no personal income tax for residents."
   },
   "MO": {
     "effectiveRate": 0.07,
-    "description": "Progressive salaries tax in Macao with a standard maximum effective rate capped around 7-10% for high earners."
+    "description": "Progressive salaries tax in Macao with a maximum rate of 12 percent, effective rate around 7 percent for 85k USD after standard deductions and allowances."
   }
 }

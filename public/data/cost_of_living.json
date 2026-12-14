@@ -1,62 +1,62 @@
 {
   "US": {
-    "index": 125,
-    "description": "High cost of living index excluding rent across major metropolitan and suburban areas"
+    "index": 140,
+    "description": "Cost of living excluding rent is moderately high, driven by groceries, utilities, and transportation in urban centers."
   },
   "IN": {
-    "index": 45,
-    "description": "Very affordable cost of living for groceries, utilities, and local transport excluding rent."
+    "index": 35,
+    "description": "Very affordable cost of living for groceries, utilities, and transport compared to Western baselines."
   },
   "SG": {
     "index": 125,
-    "description": "High cost of living driven by imported goods, transport, and services"
+    "description": "High cost of living driven by imported goods, transport, and dining out"
   },
   "CH": {
     "index": 175,
-    "description": "High cost of living covering groceries, utilities, transportation, and dining out in Switzerland"
+    "description": "High consumer prices for goods, services, and dining out, excluding rent."
   },
   "NL": {
     "index": 125,
-    "description": "High cost of living covering groceries, dining out, utilities, and public transport."
+    "description": "High cost of living covering groceries, utilities, and public transport"
   },
   "GB": {
-    "index": 115,
-    "description": "Cost of living excluding rent is moderately high, driven by utilities, transport, and groceries"
+    "index": 105,
+    "description": "Moderate to high cost of living excluding rent, driven by utilities, transport, and groceries"
   },
   "CA": {
-    "index": 120,
-    "description": "Moderate to high cost of living for groceries, utilities, transportation, and entertainment"
+    "index": 115,
+    "description": "Moderate to high cost of living including groceries, utilities, and public transit"
   },
   "AE": {
-    "index": 110,
-    "description": "Moderate to high cost of living excluding rent, driven by imported goods and services"
+    "index": 115,
+    "description": "High cost of living driven by imported goods, utilities, and dining, excluding rent"
   },
   "NO": {
-    "index": 150,
-    "description": "High cost of living covering groceries, utilities, transportation, and dining out"
+    "index": 145,
+    "description": "High cost of living covering groceries, dining out, utilities, and public transport excluding housing"
   },
   "IE": {
     "index": 125,
-    "description": "High cost of living including groceries, utilities, and transport, excluding rent"
+    "description": "High cost of living driven by imported goods, services, and energy prices."
   },
   "LU": {
     "index": 125,
-    "description": "High cost of living including groceries, utilities, and transport"
+    "description": "High cost of living covering groceries, dining, utilities, and public transport"
   },
   "AU": {
     "index": 125,
-    "description": "Moderate to high cost of living for groceries, utilities, and transport compared to the global baseline"
+    "description": "High cost of goods and services, particularly utilities, dining out, and groceries relative to the baseline"
   },
   "QA": {
     "index": 115,
-    "description": "Relatively high cost of imported goods, dining, and utilities."
+    "description": "Cost of living is relatively high due to imported goods, dining, and utilities, though subsidized fuel and energy offset some expenses."
   },
   "BN": {
-    "index": 85,
-    "description": "Moderate cost of living with subsidized local goods and fuel, but higher costs for imported items."
+    "index": 95,
+    "description": "Cost of living is moderate, largely driven by subsidized utilities and fuel, but imported goods can be higher."
   },
   "MO": {
     "index": 125,
-    "description": "High cost of imported goods and dining out due to Macao's status as a densely populated special administrative region."
+    "description": "High cost of imported goods and dining out due to Macao being a densely populated special administrative region dependent on imports."
   }
 }
